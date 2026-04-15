@@ -1,0 +1,161 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage.Master.cs" Inherits="Asher.Site1" %>
+
+<!DOCTYPE html>
+
+
+<html>
+<head runat="server">
+        <link href="themes/2/js-image-slider.css" rel="stylesheet" type="text/css" />
+    <script src="themes/2/js-image-slider.js" type="text/javascript"></script>
+    <link href="generic.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link rel="stylesheet" media="screen" href="https://fontlibrary.org//face/droid-arabic-kufi" type="text/css"/>
+    <link href="CSS/EARLY_ACCESS.css" rel="stylesheet" />
+    <link href="https://fontlibrary.org/face/droid-arabic-kufi" rel="stylesheet" />
+    <link href="CSS/StyleSheet2.css" rel="stylesheet" />
+    <title>Tenth Of Ramadan City</title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <table class="auto-style1">
+        
+        <tr>
+            <td colspan="2">
+                <div id="header">
+                    <img src="/img/header2.jpg" /></div>
+            </td>
+
+        </tr>
+        <tr>
+            <td colspan="2">
+                <%--<div id="menuBar">
+                    <ul>
+                        <li><a href="#">&nbsp;  <i class="fa-solid fa-house"></i>الرئيسية</a></li>
+                        <li><a href="#">خدمات المواطنين</a>
+                            <div class="sub-menu1">
+                                <ul>
+                                    <li><a href="#">استلام قطعة أرض</a></li>
+                                    <li><a href="#">استلام وحدة</a></li>
+                                    <li><a href="#">تنازل <i class="fa-solid fa-angle-left"></i></a>
+                                        <ul class="sub-menu2">
+                                            <li><a href="#"> تنازل عن وحده</a></li>
+                                            <li><a href="#"> تنازل عن أرض</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li><a href="#">أهم الأخبار</a></li>
+                        <li><a href="#">نتائج القرعات </a></li>
+                        <li><a href="#engazat">إنجازات المدينة </a></li>
+                        <li><a href="#">الأراضي المتاحة</a></li>
+                        <li><a href="#contactUs">للاتصال بنا</a></li>
+                    </ul>
+                </div>--%>
+                <div class="navbar">
+                    <a href="/Default.aspx"><i class="fa-solid fa-house"></i>الرئيسية</a>
+                    <a href="/#news">أهم الأخبار</a>
+                    <div class="dropdown">
+                        <button class="dropbtn">
+                            خدمات المواطنين 
+      <i class="fa fa-caret-down"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="/Estlam_Ard.aspx">استلام قطعة أرض</a>
+                            <a href="/Bian_Salhiah.aspx">بيان صلاحية</a>
+                            <%--<a href="#">طلب توصيل كهرباء</a>--%>
+                            <div class="dropdown2">
+                                <button class="dropbtn2">
+                                    تراخيص 
+      <i class="fa-solid fa-angle-left"></i>
+                                </button>
+                                <div class="dropdown-content2">
+                                    <a href="/Tar5is_Inshaa.aspx"> إنشاء</a>
+                                    <a href="/Tar5is_Ta2lia.aspx"> تعلية</a>
+                                    <a href="/Tra5is_Edafa.aspx"> إضافة</a>
+                                </div>
+                            </div>
+                            <a href="/Customer_Service.aspx">أخــــرى</a>
+                        </div>
+                    </div>
+                    <a href="/#engazat">إنجازات المدينة </a>
+                    <a href="http://www.newcities.gov.eg/Small_lands/default.aspx">الأراضي المتاحة</a>
+                    <a href="/#contactUs">للاتصال بنا</a>
+                </div>
+            </td>
+        </tr>
+        <tr>
+           <%-- <td id="sideBar">
+                <table class="auto-style1">
+                    <tr>
+                        <td>كلمة السيد الوزير </td>
+                    </tr>
+                    <tr>
+                        <td>كلمة السيد رئيس الجهاز</td>
+                    </tr>
+                    <tr>
+                        <td>إنجازات جهاز المدينة</td>
+                    </tr>
+                    <tr>
+                        <td>دار مصر</td>
+                    </tr>
+                    <tr>
+                        <td>المشروع القومي للإسكان</td>
+                    </tr>
+                    <tr>
+                        <td>الإسكان الاجتماعي</td>
+                    </tr>
+                    <tr>
+                        <td>الإدارة العقارية </td>
+                    </tr>
+                    <tr>
+                        <td>إستعلام عن فاتورة مياه</td>
+                    </tr>
+                    <tr>
+                        <td>المركز التكنولوجي</td>
+                    </tr>
+                    <tr>
+                        <td>المناقصات والعطاءات</td>
+                    </tr>
+                    <tr>
+                        <td>الدليل النموذجي</td>
+                    </tr>
+                    <tr>
+                        <td>تراخيص المحلات</td>
+                    </tr>
+                    <tr>
+                        <td>التنمية بالمدينة</td>
+                    </tr>
+                    <tr>
+                        <td>الزراعة</td>
+                    </tr>
+                </table>
+            </td>--%>
+            <td colspan="2" >
+                <form id="form1" runat="server">
+                    <div id="content">
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </div>
+                </form>
+            </td>
+        </tr>    
+    </table>
+    <footer class="footer">
+        <p>Copyrights@<span>EngOmniaEltokhey </span></p>
+        <div class="footericons">
+            مع تحيات جهاز تنمية مدينة العاشر من رمضان
+        </div>
+        <div>
+            <a href="https://m.facebook.com/10ramadancity?refid=52&__tn__=C-R"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+    </footer>
+</body>
+</html>
